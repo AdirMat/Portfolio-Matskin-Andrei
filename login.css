@@ -1,0 +1,100 @@
+.auth-split {
+  display: flex;
+  min-height: 100vh;
+}
+
+.auth-visual {
+  flex: 7;
+  position: relative;
+  background-color: #3b49df;
+  overflow: hidden;
+  min-height: 100%;
+}
+
+.auth-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.auth-panel {
+  flex: 3;
+  min-width: 360px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: flex-start; /* прижимаем карточку к верхнему краю панели */
+  justify-content: center;
+  padding: 64px 24px 40px; /* первый параметр — верхний отступ, задаёт высоту карточки */
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #64748b;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle-password:hover {
+  color: #0f172a;
+}
+
+@media (max-width: 860px) {
+  .auth-split {
+    flex-direction: column;
+  }
+
+  .auth-visual {
+    min-height: 240px;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.auth-switch {
+  margin-top: 14px;
+  font-size: 0.92rem;
+  color: #64748b;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  opacity: 0.8;
+}
