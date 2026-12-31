@@ -98,3 +98,8 @@
 .link-button:hover {
   opacity: 0.8;
 }
+
+.auth-card .card:hover {
+  transform: none;
+  box-shadow: none;
+}

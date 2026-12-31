@@ -42,3 +42,10 @@ if (switchToRegisterBtn && switchToSigninBtn && signinCard && registerCard) {
     signinCard.classList.remove("hidden");
   });
 }
+
+document.querySelectorAll(".auth-form").forEach((form) => {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault(); // не даём браузеру отправлять POST на '#'
+    window.location.href = "unavailable.html"; // открываем заглушку
+  });
+});
