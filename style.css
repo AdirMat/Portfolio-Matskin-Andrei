@@ -28,12 +28,30 @@ body {
 }
 
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background-color: #0f172a;
-  color: #f8fafc;
+  position: sticky; /* «липкое» позиционирование */
+  top: 0; /* точка прилипания. Значение 0 говорит браузеру: «Приклей этот блок ровно к самому верхнему краю окна  */
+  z-index: 100; /* порядок слоёв по глубине (ось Z, направленная на пользователя)  */
+  background-color: #0f172a; /* заливает весь прямоугольник блока */
+  color: #f8fafc; /* цвет текста внутри шапки  */
   padding: 16px 0;
+}
+.nav {
+  display: flex;
+  align-items: center; /* выравнивает текст меню и иконку по вертикали */
+  gap: 20px;
+}
+
+.login-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  transition: color 0.2s;
+}
+
+.login-icon:hover {
+  color: #ffffff;
+  transform: scale(1.15); /* Увеличение размера на 15% (1.0 = 100%) */
 }
 
 .header-inner {
@@ -61,6 +79,7 @@ body {
 
 .nav a:hover {
   color: #ffffff;
+  transform: scale(1.15); /* Увеличение размера на 15% (1.0 = 100%) */
 }
 
 .hero {
@@ -126,12 +145,49 @@ h2 {
 
 .site-footer {
   margin-top: 40px;
-  padding: 24px 0;
-  border-top: 1px solid #e2e8f0;
+  padding: 16px 0;
+  border-top: 2px solid #0f172a; /*  рисует верхнюю границу (полоску) толщиной 2px,  */
+
   color: #64748b;
   font-size: 0.9rem;
 }
 
-.title-right{
-    padding-left: 5px;
+.title-right {
+  padding-left: 5px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  margin-top: 6px;
+  padding: 10px 16px;
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #1e293b;
 }
